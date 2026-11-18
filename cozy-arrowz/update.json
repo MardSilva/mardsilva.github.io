@@ -6,16 +6,16 @@
   },
   "updatedAt": "2026-11-18",
   "latestRelease": {
-    "version": "0.2.3",
-    "buildNumber": 21,
-    "displayVersion": "0.2.3",
+    "version": "0.2.4",
+    "buildNumber": 22,
+    "displayVersion": "0.2.4",
     "releaseNotes": {
-      "pt-PT": "• Procura amigos pela alcunha, envia pedidos de amizade e gere a tua lista.\n• Convida amigos para Duplas e aceita ou recusa convites recebidos.\n• Acompanha as estatísticas do teu percurso Solo e as semanas numeradas de forma contínua.\n• Pequenos ajustes visuais na lista de amigos e no diálogo de remoção.",
-      "en-US": "• Find friends by nickname, send friend requests, and manage your friends list.\n• Invite friends to Duos and accept or decline invitations.\n• Track your Solo journey with statistics and continuously numbered weeks.\n• Small visual improvements to the friends list and removal confirmation.",
-      "pt-BR": "• Encontre amigos pelo apelido, envie pedidos de amizade e gerencie sua lista.\n• Convide amigos para Duplas e aceite ou recuse convites recebidos.\n• Acompanhe as estatísticas do modo Solo e as semanas numeradas de forma contínua.\n• Pequenos ajustes visuais na lista de amigos e na confirmação de remoção."
+      "pt-PT": "• Procura amigos pela alcunha, envia pedidos de amizade e gere a tua lista.\n• Convida amigos para Duplas e aceita ou recusa convites recebidos.\n• Acompanha as estatísticas do teu percurso Solo e as semanas numeradas de forma contínua.\n• Pequenos ajustes visuais na lista de amigos e no diálogo de remoção.\n• Ao atualizar, as novidades da versão aparecem uma única vez e ficam disponíveis para consulta em Novidades.",
+      "en-US": "• Find friends by nickname, send friend requests, and manage your friends list.\n• Invite friends to Duos and accept or decline invitations.\n• Track your Solo journey with statistics and continuously numbered weeks.\n• Small visual improvements to the friends list and removal confirmation.\n• After updating, each version’s news appears once and remains available to revisit in News.",
+      "pt-BR": "• Encontre amigos pelo apelido, envie pedidos de amizade e gerencie sua lista.\n• Convide amigos para Duplas e aceite ou recuse convites recebidos.\n• Acompanhe as estatísticas do modo Solo e as semanas numeradas de forma contínua.\n• Pequenos ajustes visuais na lista de amigos e na confirmação de remoção.\n• Após atualizar, as novidades da versão aparecem uma única vez e ficam disponíveis para consulta em Novidades."
     }
   },
-  "minimumSupportedBuildNumber": 19,
+  "minimumSupportedBuildNumber": 20,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.eswareapps.games.cozyarrowz",
   "updateMessages": {
     "pt-PT": "Está disponível uma atualização do Cozy Arrowz.",
