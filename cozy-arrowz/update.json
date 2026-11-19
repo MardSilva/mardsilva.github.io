@@ -4,18 +4,18 @@
     "id": "com.eswareapps.games.cozyarrowz",
     "name": "Cozy Arrowz"
   },
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-11-19",
   "latestRelease": {
-    "version": "0.2.4",
-    "buildNumber": 22,
-    "displayVersion": "0.2.4",
+    "version": "0.2.5",
+    "buildNumber": 25,
+    "displayVersion": "0.2.5",
     "releaseNotes": {
-      "pt-PT": "• Procura amigos pela alcunha, envia pedidos de amizade e gere a tua lista.\n• Convida amigos para Duplas e aceita ou recusa convites recebidos.\n• Acompanha as estatísticas do teu percurso Solo e as semanas numeradas de forma contínua.\n• Pequenos ajustes visuais na lista de amigos e no diálogo de remoção.\n• Ao atualizar, as novidades da versão aparecem uma única vez e ficam disponíveis para consulta em Novidades.",
-      "en-US": "• Find friends by nickname, send friend requests, and manage your friends list.\n• Invite friends to Duos and accept or decline invitations.\n• Track your Solo journey with statistics and continuously numbered weeks.\n• Small visual improvements to the friends list and removal confirmation.\n• After updating, each version’s news appears once and remains available to revisit in News.",
-      "pt-BR": "• Encontre amigos pelo apelido, envie pedidos de amizade e gerencie sua lista.\n• Convide amigos para Duplas e aceite ou recuse convites recebidos.\n• Acompanhe as estatísticas do modo Solo e as semanas numeradas de forma contínua.\n• Pequenos ajustes visuais na lista de amigos e na confirmação de remoção.\n• Após atualizar, as novidades da versão aparecem uma única vez e ficam disponíveis para consulta em Novidades."
+      "pt-PT": "• As quatro Ligas ganharam cartões, ilustrações e cores próprios, adaptados aos modos claro, escuro e de alto contraste.\n• Percurso Solo, Duplas e classificação com uma nova apresentação.\n• Agora escolhes uma alcunha antes de entrar nas Ligas, com mais expressões para o avatar.\n• O arranque do jogo está mais suave, com um ecrã de abertura adaptado ao tema.\n• Ajustámos os fundos, a leitura em ecrãs pequenos e a identidade do jogador entre Ligas e moedas.",
+      "en-US": "• All four Leagues now have their own cards, illustrations, and colors, adapted to light, dark, and high-contrast modes.\n• Solo progress, Duos, and leaderboards have a refreshed layout.\n• Choose a nickname before joining Leagues, with more expressions for your avatar.\n• Game startup is smoother, with a launch screen that matches your theme.\n• Refined backgrounds, small-screen readability, and shared player identity across Leagues and coins.",
+      "pt-BR": "• As quatro Ligas ganharam cartões, ilustrações e cores próprias, adaptados aos modos claro, escuro e de alto contraste.\n• Progresso Solo, Duplas e classificação com uma nova apresentação.\n• Agora você escolhe um apelido antes de entrar nas Ligas, com mais expressões para o avatar.\n• A abertura do jogo ficou mais suave, com uma tela inicial adaptada ao tema.\n• Ajustamos os fundos, a leitura em telas pequenas e a identidade do jogador entre Ligas e moedas."
     }
   },
-  "minimumSupportedBuildNumber": 20,
+  "minimumSupportedBuildNumber": 23,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.eswareapps.games.cozyarrowz",
   "updateMessages": {
     "pt-PT": "Está disponível uma atualização do Cozy Arrowz.",
