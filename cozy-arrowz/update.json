@@ -4,18 +4,18 @@
     "id": "com.eswareapps.games.cozyarrowz",
     "name": "Cozy Arrowz"
   },
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-11-26",
   "latestRelease": {
-    "version": "0.2.5",
-    "buildNumber": 25,
-    "displayVersion": "0.2.5",
+    "version": "1.0.0",
+    "buildNumber": 35,
+    "displayVersion": "1.0.0",
     "releaseNotes": {
-      "pt-PT": "• As quatro Ligas ganharam cartões, ilustrações e cores próprios, adaptados aos modos claro, escuro e de alto contraste.\n• Percurso Solo, Duplas e classificação com uma nova apresentação.\n• Agora escolhes uma alcunha antes de entrar nas Ligas, com mais expressões para o avatar.\n• O arranque do jogo está mais suave, com um ecrã de abertura adaptado ao tema.\n• Ajustámos os fundos, a leitura em ecrãs pequenos e a identidade do jogador entre Ligas e moedas.",
-      "en-US": "• All four Leagues now have their own cards, illustrations, and colors, adapted to light, dark, and high-contrast modes.\n• Solo progress, Duos, and leaderboards have a refreshed layout.\n• Choose a nickname before joining Leagues, with more expressions for your avatar.\n• Game startup is smoother, with a launch screen that matches your theme.\n• Refined backgrounds, small-screen readability, and shared player identity across Leagues and coins.",
-      "pt-BR": "• As quatro Ligas ganharam cartões, ilustrações e cores próprias, adaptados aos modos claro, escuro e de alto contraste.\n• Progresso Solo, Duplas e classificação com uma nova apresentação.\n• Agora você escolhe um apelido antes de entrar nas Ligas, com mais expressões para o avatar.\n• A abertura do jogo ficou mais suave, com uma tela inicial adaptada ao tema.\n• Ajustamos os fundos, a leitura em telas pequenas e a identidade do jogador entre Ligas e moedas."
+      "pt-PT": "• Interface renovada com dez paletas para os modos claro, escuro e alto contraste.\n• Início, Jogo, Álbum, Ligas e Definições receberam novos layouts e ajustes para ecrãs pequenos.\n• Novas animações nas descobertas e no fim dos níveis, com efeitos para autocolantes raros.\n• Compra única para remover anúncios intersticiais. Os vídeos recompensados continuam disponíveis.\n• Um agradecimento aos primeiros Arrowzers.",
+      "en-US": "• A refreshed interface with ten palettes for light, dark and high-contrast modes.\n• Home, Game, Album, Leagues and Settings have new layouts and small-screen refinements.\n• New discovery and level-completion animations, with special effects for rare stickers.\n• A one-time purchase removes interstitial ads. Rewarded videos remain available.\n• A thank-you to our first Arrowzers.",
+      "pt-BR": "• Interface renovada com dez paletas para os modos claro, escuro e alto contraste.\n• Início, Jogo, Álbum, Ligas e Configurações receberam novos layouts e ajustes para telas menores.\n• Novas animações nas descobertas e ao concluir níveis, com efeitos para adesivos raros.\n• Compra única para remover anúncios intersticiais. Os vídeos recompensados continuam disponíveis.\n• Um agradecimento aos primeiros Arrowzers."
     }
   },
-  "minimumSupportedBuildNumber": 23,
+  "minimumSupportedBuildNumber": 35,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.eswareapps.games.cozyarrowz",
   "updateMessages": {
     "pt-PT": "Está disponível uma atualização do Cozy Arrowz.",
