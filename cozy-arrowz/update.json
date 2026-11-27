@@ -4,15 +4,15 @@
     "id": "com.eswareapps.games.cozyarrowz",
     "name": "Cozy Arrowz"
   },
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-27",
   "latestRelease": {
-    "version": "1.0.0",
-    "buildNumber": 35,
-    "displayVersion": "1.0.0",
+    "version": "1.0.1",
+    "buildNumber": 36,
+    "displayVersion": "1.0.1",
     "releaseNotes": {
-      "pt-PT": "• Interface renovada com dez paletas para os modos claro, escuro e alto contraste.\n• Início, Jogo, Álbum, Ligas e Definições receberam novos layouts e ajustes para ecrãs pequenos.\n• Novas animações nas descobertas e no fim dos níveis, com efeitos para autocolantes raros.\n• Compra única para remover anúncios intersticiais. Os vídeos recompensados continuam disponíveis.\n• Um agradecimento aos primeiros Arrowzers.",
-      "en-US": "• A refreshed interface with ten palettes for light, dark and high-contrast modes.\n• Home, Game, Album, Leagues and Settings have new layouts and small-screen refinements.\n• New discovery and level-completion animations, with special effects for rare stickers.\n• A one-time purchase removes interstitial ads. Rewarded videos remain available.\n• A thank-you to our first Arrowzers.",
-      "pt-BR": "• Interface renovada com dez paletas para os modos claro, escuro e alto contraste.\n• Início, Jogo, Álbum, Ligas e Configurações receberam novos layouts e ajustes para telas menores.\n• Novas animações nas descobertas e ao concluir níveis, com efeitos para adesivos raros.\n• Compra única para remover anúncios intersticiais. Os vídeos recompensados continuam disponíveis.\n• Um agradecimento aos primeiros Arrowzers."
+      "pt-PT": "• Agora podes acelerar a saída das setas nas Definições, na nova secção Jogabilidade.\n• Escolhe entre Rápida, Muito rápida e Máxima. A velocidade original continua ativa por defeito, e a dificuldade dos puzzles mantém-se.",
+      "en-US": "• You can now speed up exiting arrows in Settings, under the new Gameplay section.\n• Choose Fast, Very fast, or Maximum. The original speed remains the default, and puzzle difficulty stays the same.",
+      "pt-BR": "• Agora você pode acelerar a saída das setas em Configurações, na nova seção Jogabilidade.\n• Escolha entre Rápida, Muito rápida e Máxima. A velocidade original continua ativa por padrão, e a dificuldade dos puzzles permanece igual."
     }
   },
   "minimumSupportedBuildNumber": 35,
