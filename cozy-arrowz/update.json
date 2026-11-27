@@ -6,16 +6,16 @@
   },
   "updatedAt": "2026-11-27",
   "latestRelease": {
-    "version": "1.0.1",
-    "buildNumber": 36,
-    "displayVersion": "1.0.1",
+    "version": "1.0.3",
+    "buildNumber": 38,
+    "displayVersion": "1.0.3",
     "releaseNotes": {
-      "pt-PT": "• Agora podes acelerar a saída das setas nas Definições, na nova secção Jogabilidade.\n• Escolhe entre Rápida, Muito rápida e Máxima. A velocidade original continua ativa por defeito, e a dificuldade dos puzzles mantém-se.",
-      "en-US": "• You can now speed up exiting arrows in Settings, under the new Gameplay section.\n• Choose Fast, Very fast, or Maximum. The original speed remains the default, and puzzle difficulty stays the same.",
-      "pt-BR": "• Agora você pode acelerar a saída das setas em Configurações, na nova seção Jogabilidade.\n• Escolha entre Rápida, Muito rápida e Máxima. A velocidade original continua ativa por padrão, e a dificuldade dos puzzles permanece igual."
+      "pt-PT": "• Uniformizámos os títulos das secções das Definições e melhorámos a visibilidade dos interruptores desativados em todas as paletas e modos de cor.",
+      "en-US": "• Standardized Settings section headings and improved the visibility of inactive switches across all color palettes and display modes.",
+      "pt-BR": "• Padronizamos os títulos das seções de Configurações e melhoramos a visibilidade dos interruptores desativados em todas as paletas e modos de cor."
     }
   },
-  "minimumSupportedBuildNumber": 35,
+  "minimumSupportedBuildNumber": 38,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.eswareapps.games.cozyarrowz",
   "updateMessages": {
     "pt-PT": "Está disponível uma atualização do Cozy Arrowz.",
