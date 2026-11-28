@@ -7,15 +7,15 @@
   "updatedAt": "2026-11-27",
   "latestRelease": {
     "version": "1.0.3",
-    "buildNumber": 38,
+    "buildNumber": 47,
     "displayVersion": "1.0.3",
     "releaseNotes": {
-      "pt-PT": "• Uniformizámos os títulos das secções das Definições e melhorámos a visibilidade dos interruptores desativados em todas as paletas e modos de cor.",
-      "en-US": "• Standardized Settings section headings and improved the visibility of inactive switches across all color palettes and display modes.",
-      "pt-BR": "• Padronizamos os títulos das seções de Configurações e melhoramos a visibilidade dos interruptores desativados em todas as paletas e modos de cor."
+      "pt-PT": "• Correções gerais e últimos ajustes de dezembro, incluindo melhorias na surpresa de dezembro do Cozy.",
+      "en-US": "• General fixes and final December adjustments, including improvements to Cozy's December surprise.",
+      "pt-BR": "• Correções gerais e últimos ajustes de dezembro, incluindo melhorias na surpresa de dezembro do Cozy."
     }
   },
-  "minimumSupportedBuildNumber": 38,
+  "minimumSupportedBuildNumber": 47,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.eswareapps.games.cozyarrowz",
   "updateMessages": {
     "pt-PT": "Está disponível uma atualização do Cozy Arrowz.",
