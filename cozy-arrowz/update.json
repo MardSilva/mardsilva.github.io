@@ -4,18 +4,18 @@
     "id": "com.eswareapps.games.cozyarrowz",
     "name": "Cozy Arrowz"
   },
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-30",
   "latestRelease": {
-    "version": "1.0.3",
-    "buildNumber": 47,
-    "displayVersion": "1.0.3",
+    "version": "1.0.4",
+    "buildNumber": 51,
+    "displayVersion": "1.0.4",
     "releaseNotes": {
-      "pt-PT": "• Correções gerais e últimos ajustes de dezembro, incluindo melhorias na surpresa de dezembro do Cozy.",
-      "en-US": "• General fixes and final December adjustments, including improvements to Cozy's December surprise.",
-      "pt-BR": "• Correções gerais e últimos ajustes de dezembro, incluindo melhorias na surpresa de dezembro do Cozy."
+      "pt-PT": "• O Álbum de Descobertas ganhou uma animação de abertura para acompanhar os novos autocolantes.\n• Corrigimos a repetição do autocolante ao concluir um nível: a descoberta é revelada uma única vez.\n• Reorganizámos o ecrã de conquista para dar mais espaço ao álbum, às recompensas e aos botões, mesmo em telemóveis mais pequenos.\n• As descobertas têm agora classificações mais claras: Comum, Pouco comum e Descoberta rara.",
+      "en-US": "• The Discovery Album now opens with an animation when you unlock new stickers.\n• Fixed the repeated sticker reveal after completing a level: discoveries now appear once.\n• We adjusted the completion screen to give the album, rewards, and buttons more room, even on smaller phones.\n• Discoveries now have clearer rarity labels: Common, Uncommon, and Rare discovery.",
+      "pt-BR": "• O Álbum de Descobertas ganhou uma animação de abertura para acompanhar os novos adesivos.\n• Corrigimos a repetição do adesivo ao concluir um nível: a descoberta é revelada uma única vez.\n• Reorganizamos a tela de conquista para dar mais espaço ao álbum, às recompensas e aos botões, inclusive em celulares menores.\n• As descobertas agora têm classificações mais claras: Comum, Pouco comum e Descoberta rara."
     }
   },
-  "minimumSupportedBuildNumber": 47,
+  "minimumSupportedBuildNumber": 51,
   "storeUrl": "https://play.google.com/store/apps/details?id=com.eswareapps.games.cozyarrowz",
   "updateMessages": {
     "pt-PT": "Está disponível uma atualização do Cozy Arrowz.",
