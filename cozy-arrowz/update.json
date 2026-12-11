@@ -4,15 +4,15 @@
     "id": "com.eswareapps.games.cozyarrowz",
     "name": "Cozy Arrowz"
   },
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "latestRelease": {
     "version": "1.0.4",
-    "buildNumber": 52,
+    "buildNumber": 54,
     "displayVersion": "1.0.4",
     "releaseNotes": {
-      "pt-PT": "• Já podes eliminar o teu perfil nas Definições da Liga, com uma confirmação antes de o apagar.\n• A eliminação apaga pontuações, amizades e duplas da Liga e invalida os ficheiros de recuperação antigos. O progresso, as moedas e as compras do jogo mantêm-se.\n• Corrigimos o contraste dos títulos e textos dos diálogos para que sejam legíveis em todos os temas.",
-      "en-US": "• You can now delete your profile in League settings, with a confirmation before deletion.\n• Deletion clears League scores, friendships and duos and makes old recovery files unusable. Your game progress, coins and purchases are kept.\n• Improved dialog title and message contrast to keep text readable across themes.",
-      "pt-BR": "• Agora você pode excluir seu perfil nas Configurações da Liga, com uma confirmação antes da exclusão.\n• A exclusão apaga pontuações, amizades e duplas da Liga e invalida os arquivos de recuperação antigos. O progresso, as moedas e as compras do jogo são mantidos.\n• Corrigimos o contraste dos títulos e textos das caixas de diálogo para melhorar a leitura em todos os temas."
+      "pt-PT": "• A loja apresenta mensagens claras quando a compra «Remover anúncios» está pendente, falha ou ainda não pôde ser validada.\n• Melhorámos os diagnósticos de falhas de compra para ajudar a resolver problemas de confirmação.",
+      "en-US": "• The shop now shows clearer messages when a “Remove Ads” purchase is pending, fails, or cannot yet be verified.\n• Improved purchase failure diagnostics to help troubleshoot verification issues.",
+      "pt-BR": "• A loja mostra mensagens claras quando a compra “Remover anúncios” está pendente, falha ou ainda não pôde ser validada.\n• Melhoramos os diagnósticos de falhas de compra para ajudar a resolver problemas de confirmação."
     }
   },
   "minimumSupportedBuildNumber": 51,
